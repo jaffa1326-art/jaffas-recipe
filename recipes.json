@@ -1,5 +1,5 @@
 {
-  "Database Version": 122,
+  "Database Version": 123,
   "categories": ["Accompaniments & Side Dishes", "Beverages", "Breads", "Cakes, Pastries & Biscuits", "Confectionery", "Desserts", "Dressings & Dips", "Ice Creams & Sorbets", "Main Courses", "Marinades & Sauces", "Preserves, Relishes & Pickles", "Pâtés & Terrines", "Salads", "Snacks", "Soups", "Starters, Appetizers & Hors d'oeuvres"],
   "styles": ["Alsace", "American", "Asian", "Australian", "Austria", "Belgian", "Bolivian", "Brazilian", "British", "British-Indian", "Burmese", "Caribbean", "Chilean", "Chinese", "Creole", "Czech", "Danish", "Dutch", "Egyptian", "English", "Finish", "French", "Georgian", "German", "Greek", "Hungarian", "Indian", "Indonesian", "International", "Irish", "Israeli", "Italian", "Jamaican", "Japanese", "Korean", "Lebanese", "Luxembourg", "Malaysian", "Mauritian", "Mediterranean", "Mexican", "Middle Eastern", "Nepalese", "New Zealand", "Norwegian", "Pakistani", "Palestinian", "Papua New Guinea", "Peruvian", "Philippino", "Polish", "Portuguese", "Russian", "Scottish", "Spanish", "Sri Lankan", "Swedish", "Swiss", "Taiwanese", "Thai", "Turkish", "Ukrainian", "Uzbek", "Venezuelan", "Vietnamese", "Welsh"],
   "recipes": [
@@ -7684,6 +7684,19 @@
       "Yield": "4 servings",
       "Country/Style": "British",
       "Keywords": "tart",
+      "Rating": ""
+    },
+    {
+      "Record No.": "592",
+      "Title": "Fish pie with cheesy mash",
+      "Category": "Main Courses",
+      "Ingredients": "50g butter\n1 large leek, sliced\n50g plain flour\n500ml whole milk\n750g fish mixture (200g salmon, 200g cod, 200g smoked haddock, 100g prawns)\n150g frozen peas\n2 tablespoons fresh dill, chopped\n¼ tablespoon tarragon, chopped\n½ teaspoon freshly ground black pepper\n½ tablespoon salt\nMashed Potato Topping:\n850g floury potatoes such as Maris Piper, Desiree, or King Edward \n120ml warm double cream\n30g room temperature butter\n1 teaspoon salt\n80g grated cheddar cheese",
+      "Preparation": "Start the fish pie filling while the potatoes are cooking. Place a pan on medium heat and melt the butter. Add the leeks and saute until soft. Sprinkle on the flour and stir to combine. Cook for a minute and whisk in a little of the warm milk at a time, stirring continuously until you have a smooth and velvety mixture. Cook for a few minutes until the mixture is thickened.\nAdd the fish mixture, dill, tarragon, peas, freshly ground black pepper, and salt, give it a good stir, and remove from the heat. Spoon the mixture into a pie dish of 10 \" (25-27 cm) diameter (or any similar-sized rectangular or oval oven dish).\nPreheat the fan oven to 180° C. Add the heavy cream, butter, and salt to the potato. Mash using a masher or a ricer until smooth. Stir in the grated cheddar cheese.\nSpoon the mashed potato on top of the fish mixture and spread it out evenly using a fork or pallet knife. Give it a lined pattern to help the mash crisp up. Place the dish in the oven and cook for 30-35 minutes until the top is golden and the filling is bubbling.",
+      "Preparation Time": "15 minutes",
+      "Cook Time": "35 minutes",
+      "Yield": "4 servings",
+      "Country/Style": "British",
+      "Keywords": "pie, fish, seafood",
       "Rating": ""
     }
   ]
