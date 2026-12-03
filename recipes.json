@@ -1,5 +1,5 @@
 {
-  "Database Version": 123,
+  "Database Version": 124,
   "categories": ["Accompaniments & Side Dishes", "Beverages", "Breads", "Cakes, Pastries & Biscuits", "Confectionery", "Desserts", "Dressings & Dips", "Ice Creams & Sorbets", "Main Courses", "Marinades & Sauces", "Preserves, Relishes & Pickles", "Pâtés & Terrines", "Salads", "Snacks", "Soups", "Starters, Appetizers & Hors d'oeuvres"],
   "styles": ["Alsace", "American", "Asian", "Australian", "Austria", "Belgian", "Bolivian", "Brazilian", "British", "British-Indian", "Burmese", "Caribbean", "Chilean", "Chinese", "Creole", "Czech", "Danish", "Dutch", "Egyptian", "English", "Finish", "French", "Georgian", "German", "Greek", "Hungarian", "Indian", "Indonesian", "International", "Irish", "Israeli", "Italian", "Jamaican", "Japanese", "Korean", "Lebanese", "Luxembourg", "Malaysian", "Mauritian", "Mediterranean", "Mexican", "Middle Eastern", "Nepalese", "New Zealand", "Norwegian", "Pakistani", "Palestinian", "Papua New Guinea", "Peruvian", "Philippino", "Polish", "Portuguese", "Russian", "Scottish", "Spanish", "Sri Lankan", "Swedish", "Swiss", "Taiwanese", "Thai", "Turkish", "Ukrainian", "Uzbek", "Venezuelan", "Vietnamese", "Welsh"],
   "recipes": [
@@ -7697,6 +7697,19 @@
       "Yield": "4 servings",
       "Country/Style": "British",
       "Keywords": "pie, fish, seafood",
+      "Rating": ""
+    },
+    {
+      "Record No.": "593",
+      "Title": "Cheddar bay biscuit chicken pie",
+      "Category": "Main Courses",
+      "Ingredients": "3 tablespoons butter\n▢1 medium onion diced\n▢2 carrots peeled and diced\n▢2 celery stalks diced\n▢3 cloves garlic minced\n▢⅓ cup all-purpose flour\n▢2 cups chicken broth\n▢1 cup whole milk\n▢3 cups cooked chicken shredded or cubed (rotisserie chicken works great)\n▢1 cup frozen peas\n▢1 cup frozen corn\n1 teaspoon dried thyme\n½ teaspoon dried sage\n1 teaspoon salt\n½ teaspoon black pepper\nFor the Cheddar Bay Biscuit Topping:\n120g all-purpose flour\n1 tablespoon baking powder\n1 tablespoon sugar\n1 teaspoon garlic powder\n½ teaspoon salt\n230g cold butter cubed\n120g shredded sharp cheddar cheese\n240ml whole milk\nFor the Garlic Butter Topping:\n3 tablespoons melted butter\n1 teaspoon garlic,. minced\n¼ teaspoon dried parsley",
+      "Preparation": "Preheat your oven to 200°C.\nIn a large casserole over medium heat, melt the butter. Cook the hicken, add the onion, carrots, and celery. Cook for 5-7 minutes until the vegetables start to soften. Add the garlic and cook for another minute until fragrant. Sprinkle the flour over the vegetables and stir well, cooking for about 2 minutes to remove the raw flour taste.\nSlowly pour in the chicken broth while stirring constantly to avoid lumps. Add the milk and continue stirring until the mixture thickens, about 3-4 minutes. Stir in the thyme, sage, salt, and pepper. peas, and corn. Let the mixture simmer for 5 minutes, then remove from heat.\nWhile the filling simmers, make the biscuit topping. In a large bowl, whisk together the flour, baking powder, sugar, garlic powder, and salt. Cut in the cold butter using a pastry cutter or fork until the mixture looks like coarse crumbs. Stir in the cheddar cheese. Add the milk and stir just until a sticky dough forms. Don\u2019t over mix or your biscuits will be tough. Using a large spoon or cookie scoop, drop 8-10 mounds of biscuit dough on top of the hot chicken filling. Space them evenly but leave some gaps for steam to escape.\nPlace the casserole in the oven. bake for 20-25 minutes until the biscuits are golden brown and cooked through. Mix together the melted butter, garlic powder, and parsley. Brush this over the baked biscuits as soon as they come out of the oven.",
+      "Preparation Time": "10 minutes",
+      "Cook Time": "40 minutes",
+      "Yield": "8 servings",
+      "Country/Style": "American",
+      "Keywords": "pie, chicken",
       "Rating": ""
     }
   ]
