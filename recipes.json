@@ -1,5 +1,5 @@
 {
-  "Database Version": 124,
+  "Database Version": 125,
   "categories": ["Accompaniments & Side Dishes", "Beverages", "Breads", "Cakes, Pastries & Biscuits", "Confectionery", "Desserts", "Dressings & Dips", "Ice Creams & Sorbets", "Main Courses", "Marinades & Sauces", "Preserves, Relishes & Pickles", "Pâtés & Terrines", "Salads", "Snacks", "Soups", "Starters, Appetizers & Hors d'oeuvres"],
   "styles": ["Alsace", "American", "Asian", "Australian", "Austria", "Belgian", "Bolivian", "Brazilian", "British", "British-Indian", "Burmese", "Caribbean", "Chilean", "Chinese", "Creole", "Czech", "Danish", "Dutch", "Egyptian", "English", "Finish", "French", "Georgian", "German", "Greek", "Hungarian", "Indian", "Indonesian", "International", "Irish", "Israeli", "Italian", "Jamaican", "Japanese", "Korean", "Lebanese", "Luxembourg", "Malaysian", "Mauritian", "Mediterranean", "Mexican", "Middle Eastern", "Nepalese", "New Zealand", "Norwegian", "Pakistani", "Palestinian", "Papua New Guinea", "Peruvian", "Philippino", "Polish", "Portuguese", "Russian", "Scottish", "Spanish", "Sri Lankan", "Swedish", "Swiss", "Taiwanese", "Thai", "Turkish", "Ukrainian", "Uzbek", "Venezuelan", "Vietnamese", "Welsh"],
   "recipes": [
@@ -7710,6 +7710,19 @@
       "Yield": "8 servings",
       "Country/Style": "American",
       "Keywords": "pie, chicken",
+      "Rating": ""
+    },
+    {
+      "Record No.": "594",
+      "Title": "Steak and stilton pie",
+      "Category": "Main Courses",
+      "Ingredients": "For the pastry:\n225g plain flour\n100g cold butter, diced\n50g Stilton, crumbled\n1 tsp thyme leaves\nFor the filling:\n900g braising steak, trimmed and cut into 4cm chunks\n2 tbsp plain flour, plus extra for dusting\n2-3 tbsp vegetable oil\n150g small shallots, trimmed and peeled, halved if large\n6 cloves garlic, crushed\n2 carrots\n2 stick celery\n1tbsp Worcestershire sauce\n2 tbsp tomato purée\n200ml stout\n2 tbsp balsamic vinegar\n2 thyme sprigs\n1 bay leaf\n450ml beef stock\n100g Stilton, crumbled\n1 egg, beaten to glaze\nSalt\nBlack pepper",
+      "Preparation": "Place the beef, shallots, garlic, thyme, bay leaf, salt, pepper and the stout into a bowl, cover and place in the fridge overnight. \nPut all the pastry ingredients and a pinch of salt in a bowl and rub until it looks like breadcrumbs. Add 1 tablespoon of cold water and mix until it forms a ball. Wrap in clingfilm and chill for at least 30 minutes before using.\nChop the carrots and celery and microwave for 5 minutes. Remove the beef from the marinade, strain and pat dry. Heat 1 tablespoon of oil in a large, deep casserole and fry the steak in batches, adding more oil if needed, until browned all over. Sprinkle over the flour, season, and toss to coat. Slowly add the strained marinade, stirring all the time. Add the worcestershire sauce and tomato puree, and mix well. Add the stock, mixing all the time until a smooth sauce is formed then add the balsamic vinegar. Bring to the simmer, cover and cook for 1 hour then add the carrots and celery and contimue to cook until the beef is tender, about 15 - 30 minutes. Now add the crumbled stilton and mix thoroughly.\nRoll out the pastry and pour the filling into a pie dish. Brush the edges of the pie dish with beaten egg and lay the pastry on top. Press the edges with a fork to seal, decorate and pierce with a skewer. Glaze the pie with more beaten egg and bake in the oven at 180°C for 25 minutes until golden brown.",
+      "Preparation Time": "1 hour",
+      "Cook Time": "1½ hours",
+      "Yield": "6 servings",
+      "Country/Style": "British",
+      "Keywords": "pie, beef, stilton",
       "Rating": ""
     }
   ]
