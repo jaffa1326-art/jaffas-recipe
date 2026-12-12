@@ -1,5 +1,5 @@
 {
-  "Database Version": 127,
+  "Database Version": 128,
   "categories": ["Accompaniments & Side Dishes", "Beverages", "Breads", "Cakes, Pastries & Biscuits", "Confectionery", "Desserts", "Dressings & Dips", "Ice Creams & Sorbets", "Main Courses", "Marinades & Sauces", "Preserves, Relishes & Pickles", "Pâtés & Terrines", "Salads", "Snacks", "Soups", "Starters, Appetizers & Hors d'oeuvres"],
   "styles": ["Alsace", "American", "Asian", "Australian", "Austria", "Belgian", "Bolivian", "Brazilian", "British", "British-Indian", "Burmese", "Caribbean", "Chilean", "Chinese", "Creole", "Czech", "Danish", "Dutch", "Egyptian", "English", "Finish", "French", "Georgian", "German", "Greek", "Hungarian", "Indian", "Indonesian", "International", "Irish", "Israeli", "Italian", "Jamaican", "Japanese", "Korean", "Lebanese", "Luxembourg", "Malaysian", "Mauritian", "Mediterranean", "Mexican", "Middle Eastern", "Nepalese", "New Zealand", "Norwegian", "Pakistani", "Palestinian", "Papua New Guinea", "Peruvian", "Philippino", "Polish", "Portuguese", "Russian", "Scottish", "Spanish", "Sri Lankan", "Swedish", "Swiss", "Taiwanese", "Thai", "Turkish", "Ukrainian", "Uzbek", "Venezuelan", "Vietnamese", "Welsh"],
   "recipes": [
@@ -5651,7 +5651,7 @@
       "Category": "Main courses",
       "Ingredients": "400g arborio rice\n150g gorgonzola dolce cheese\n30g parmesan cheese, grated\n100 ml dry white wine\n40g butter\n1 tbsp olive oil extra virgin\n1 onion\n6 cloves garlic, crushed\n1.1l vegetable or chicken stock, hot\nsalt\npepper",
       "Preparation": "Peel and finely chop the onion. Cut the gorgonzola into small cubes.\nOver medium heat, melt ½ of the butter in a large saucepan. Add the olive oil and onion and sauté for a few minutes until translucent.\nAdd the garlic, sauté for a minute. Add the rice and fry lightly, stirring constantly and on high heat. Then deglaze with the white wine and mix well. Add a ladle of stock and reduce the heat. Simmer until all the liquid has been absorbed.\nThen keep adding a little stock and stir constantly. Once the stock is almost completely absorbed, repeat the process. This should take about 20 to 25 minutes in total. The rice should be tender but still somewhat firm to the bite. Then remove the pot from the heat.\nNow add the grated parmesan cheese, the gorgonzola cubes and the remaining butter. Season with salt and pepper and mix thoroughly until the cheese is completely melted.\nPut the risotto in bowls or deep plates and serve hot.",
-      "Preparation Time": "10 minutes",
+      "Preparation Time": "30 minutes",
       "Cook Time": "25 minutes",
       "Yield": "4 servings",
       "Country/Style": "Italian",
