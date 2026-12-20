@@ -1,5 +1,5 @@
 {
-  "Database Version": 137,
+  "Database Version": 138,
   "categories": ["Accompaniments & Side Dishes", "Beverages", "Breads", "Cakes, Pastries & Biscuits", "Confectionery", "Desserts", "Dressings & Dips", "Ice Creams & Sorbets", "Main Courses", "Marinades & Sauces", "Preserves, Relishes & Pickles", "Pâtés & Terrines", "Salads", "Snacks", "Soups", "Starters, Appetizers & Hors d'oeuvres"],
   "styles": ["Alsace", "American", "Asian", "Australian", "Austria", "Belgian", "Bolivian", "Brazilian", "British", "British-Indian", "Burmese", "Caribbean", "Chilean", "Chinese", "Creole", "Czech", "Danish", "Dutch", "Egyptian", "English", "Finish", "French", "Georgian", "German", "Greek", "Hungarian", "Indian", "Indonesian", "International", "Irish", "Israeli", "Italian", "Jamaican", "Japanese", "Korean", "Lebanese", "Luxembourg", "Malaysian", "Mauritian", "Mediterranean", "Mexican", "Middle Eastern", "Nepalese", "New Zealand", "Norwegian", "Pakistani", "Palestinian", "Papua New Guinea", "Peruvian", "Philippino", "Polish", "Portuguese", "Russian", "Scottish", "Spanish", "Sri Lankan", "Swedish", "Swiss", "Taiwanese", "Thai", "Turkish", "Ukrainian", "Uzbek", "Venezuelan", "Vietnamese", "Welsh"],
   "recipes": [
@@ -7658,6 +7658,19 @@
       "Yield": "1 Serving",
       "Country/Style": "Spanish",
       "Keywords": "Cocktail, liquor 43",
+      "Rating": ""
+    },
+    {
+      "Record No.": "602",
+      "Title": "Sticky, spicy chicken wings",
+      "Category": "Main Courses",
+      "Ingredients": "1000g chicken wings \n1 tbsp tomato paste\n2 tablespoons soy sauce\n1 tbsp garlic&ginger paste\n1 tbsp honey\n0.5 tbsp rice wine\n0.5 tbsp mirin\n1 tsp chilli flakes\n0.5 tsp freshly ground black pepper\n0.5 tsp salt\nsliced fresh chilies and spring onion to garnish",
+      "Preparation": "Remove the tips of the chicken wings and cut the wings in two. Combine the tomato paste, soy sauce, garlic and ginger paste, honey, rice wine, mirin, chilli flakes, black pepper, and salt in a bowl. Mix well until you have a smooth, rich marinade. Add the chicken wings and mix well until the wings are nicely coated with the marinade. Cover the bowl and let the wings marinate for a minimum of 2 hours, ideally overnight.\nPreheat the oven to 180° C - 356° F (fan oven). Arrange the marinated chicken wings in a single layer on a baking dish. Try not to overlap them, as this can stop them from browning properly.\nCook for 50 to 60 minutes until the wings are nicely caramelized and start to crisp on the edges.\nDuring the cooking period, rotate the chicken wings and glaze them with the marinade every 15 minutes making sure all sides are covered evenly.\nOnce cooked, garnish the wings with sliced spring onions and fresh red chillies before serving.",
+      "Preparation Time": "10 minutes",
+      "Cook Time": "50 minutes",
+      "Yield": "2 servings",
+      "Country/Style": "British",
+      "Keywords": "spicy, caramelised, wings",
       "Rating": ""
     }
   ]
